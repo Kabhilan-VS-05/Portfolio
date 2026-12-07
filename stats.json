@@ -5,27 +5,27 @@
   "languages": [
    {
     "name": "Python",
-    "count": 4,
-    "pct": 31
+    "count": 5,
+    "pct": 36
    },
    {
     "name": "HTML",
     "count": 4,
-    "pct": 31
+    "pct": 29
    },
    {
     "name": "Dart",
     "count": 3,
-    "pct": 23
+    "pct": 21
    },
    {
     "name": "JavaScript",
     "count": 2,
-    "pct": 15
+    "pct": 14
    }
   ],
   "stars": 1,
-  "contributions": 286,
+  "contributions": 287,
   "calendar": [
    [
     0,
@@ -496,6 +496,7 @@
     0
    ],
    [
+    1,
     0
    ]
   ],
@@ -508,7 +509,7 @@
   "hard": 13,
   "streak": 4,
   "active_days": 27,
-  "ranking": 979858
+  "ranking": 980374
  },
  "gfg": {
   "solved": 385,
@@ -517,5 +518,5 @@
   "institute": "Kongu Engineering College (KEC), Erode",
   "longest_streak": 2
  },
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
