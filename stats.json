@@ -498,6 +498,7 @@
    [
     1,
     0,
+    0,
     0
    ]
   ],
@@ -510,7 +511,7 @@
   "hard": 13,
   "streak": 4,
   "active_days": 27,
-  "ranking": 981349
+  "ranking": 981883
  },
  "gfg": {
   "solved": 385,
@@ -519,5 +520,5 @@
   "institute": "Kongu Engineering College (KEC), Erode",
   "longest_streak": 2
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
