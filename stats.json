@@ -501,19 +501,20 @@
     0,
     0,
     0,
+    0,
     0
    ]
   ],
   "calendar_start": "2025-12-21"
  },
  "leetcode": {
-  "solved": 189,
-  "easy": 84,
+  "solved": 190,
+  "easy": 85,
   "medium": 92,
   "hard": 13,
-  "streak": 4,
-  "active_days": 31,
-  "ranking": 966171
+  "streak": 5,
+  "active_days": 32,
+  "ranking": 955792
  },
  "gfg": {
   "solved": 389,
@@ -522,5 +523,5 @@
   "institute": "Kongu Engineering College (KEC), Erode",
   "longest_streak": 2
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
