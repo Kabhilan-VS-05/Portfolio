@@ -25,7 +25,7 @@
    }
   ],
   "stars": 1,
-  "contributions": 248,
+  "contributions": 250,
   "calendar": [
    [
     0,
@@ -499,26 +499,27 @@
     0,
     0,
     0,
+    2,
     0
    ]
   ],
   "calendar_start": "2025-12-28"
  },
  "leetcode": {
-  "solved": 191,
-  "easy": 86,
+  "solved": 192,
+  "easy": 87,
   "medium": 92,
   "hard": 13,
   "streak": 5,
-  "active_days": 33,
-  "ranking": 951974
+  "active_days": 34,
+  "ranking": 947067
  },
  "gfg": {
-  "solved": 395,
-  "score": 1013,
+  "solved": 396,
+  "score": 1017,
   "institute_rank": 78,
   "institute": "Kongu Engineering College (KEC), Erode",
   "longest_streak": 2
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
